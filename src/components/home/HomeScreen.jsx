@@ -40,7 +40,7 @@ export const HomeScreen = () => {
         return lists.map((course) => (
             (course.state_name==='activo') ?
                 (course.name_course==='RIESGOFAMI') ?
-                        <div ref={handleObserver} key={course.id}><Link to={ `/course/${ course.id }` }><img src="./assets/idRIESGOF.png" alt={course.name_course} className="img-course" /></Link></div>
+                        <div ref={handleObserver} key={course.id}><Link to={ `/course/${ course.id }` }><img src={import.meta.env.BASE_URL + "assets/idRIESGOF.png"} alt={course.name_course} className="img-course" /></Link></div>
                     :
                     <div ref={handleObserver} key={course.id}><Link to={ `/course/${ course.id }` }><img src={process.env.REACT_APP_ADMIN_URL+course.image_course} alt={course.name_course} className="img-course" /></Link></div>
                     :null

@@ -1,0 +1,8 @@
+{
+  "name": "@wfp/icons",
+  "version": "0.0.84",
+  "main": "dist/carbon-icons.js",
+  "module": "dist/carbon-icons.es.js",
+  "license": "Apache-2.0",
+  "private": true
+}

@@ -16,7 +16,7 @@ export const UnitsScreen = () => {
     const pathType = 'course_id';
     localStorage.setItem('courseId',cursoId);
     const course = (localStorage.getItem('course'))?JSON.parse(localStorage.getItem('course')):'';
-    const imgCourse = (course.name_course==='RIESGOFAMI')?"/assets/IN_riesgof.png":process.env.REACT_APP_ADMIN_URL+course.image_course;
+    const imgCourse = (course.name_course==='RIESGOFAMI')?import.meta.env.BASE_URL + "assets/IN_riesgof.png":process.env.REACT_APP_ADMIN_URL+course.image_course;
     const { loading, error, list, hasMore } = ListControlByUser(query, limit, path, pathType, cursoId);
     const loader = useRef(null);
     const observer = useRef()

@@ -24,7 +24,7 @@ export const CoursesScreen = () => {
     useEffect(() => {
         if(course!==undefined){
             setCursoNombre(course.name_course);
-            setImgCourse( (course.name_course==='RIESGOFAMI')?"/assets/IN_riesgof.png":process.env.REACT_APP_ADMIN_URL+course.image_course);
+            setImgCourse( (course.name_course==='RIESGOFAMI')?import.meta.env.BASE_URL + "assets/IN_riesgof.png":process.env.REACT_APP_ADMIN_URL+course.image_course);
             localStorage.setItem('course', JSON.stringify(course));
         }
         else{

@@ -30,7 +30,7 @@ export const Navbar = () => {
     return (
        
         <MainNavigation 
-        logo={<div className="wfp--main-navigation__logo"><Link href="/home"><img src="/assets/idWFP.png" alt="menu logo" className="menu-img" /></Link><span className="menu-title">EDUFAMI</span></div>}
+        logo={<div className="wfp--main-navigation__logo"><Link to="/home"><img src={import.meta.env.BASE_URL + "assets/idWFP.png"} alt="menu logo" className="menu-img" /></Link><span className="menu-title">EDUFAMI</span></div>}
         >
             <MainNavigationItem>
                 <Link 

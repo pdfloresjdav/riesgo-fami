@@ -102,7 +102,7 @@ export const RegisterScreen = ({ history }) => {
 
     return (
         <div className="fund-main">
-            <Link to="/auth"><img src="/assets/idEDUF.png" alt="header" className="img-head"/></Link>
+            <Link to="/auth"><img src={import.meta.env.BASE_URL + "assets/idEDUF.png"} alt="header" className="img-head"/></Link>
             <div className="text-reg-main">
                 <Form onSubmit={ handleSubmit } className="needs-validation">
                     <strong id="invalidMessage" className="invalid-feedback">

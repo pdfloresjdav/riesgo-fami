@@ -3,7 +3,6 @@ import { AuthContext } from '../../auth/AuthContext';
 import { types } from '../../types/types';
 import { useForm } from '../../hooks/useForm';
 import { useLocation, Link } from 'react-router-dom';
-import queryString from 'query-string';
 import { signIn } from "../../controllers/basicAuth";
 import { FooterMain } from '../footer/FooterMain';
 import { Form, TextInput, Button  } from "@wfp/ui";
@@ -13,7 +12,7 @@ export const LoginScreen = ({ history }) => {
 
     const { dispatch } = useContext( AuthContext );
     const location = useLocation();
-    const { q = '' } = queryString.parse( location.search );
+    const q = new URLSearchParams(location.search).get("q") ?? "";
     const [ formValues, handleInputChange ] = useForm({
         userName: q
     });
@@ -84,7 +83,7 @@ export const LoginScreen = ({ history }) => {
 
     return (
         <div className="fund-main">
-            <img src="/assets/idEDUF.png" alt="header" className="img-head"/>
+            <img src={import.meta.env.BASE_URL + "assets/idEDUF.png"} alt="header" className="img-head"/>
             <div className="text-login-main">
                 <Form onSubmit={ handleSubmit } className="needs-validation">
                     <strong id="invalidMessage" className="invalid-feedback">

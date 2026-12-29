@@ -10,7 +10,7 @@ export const StartScreen = () => {
     };
     return (
         <div className="fund-start">
-            <img src="./assets/idEDUF.png" alt="header" className="img-head"/>
+            <img src={import.meta.env.BASE_URL + "assets/idEDUF.png"} alt="header" className="img-head"/>
             <div className="text-main">
                 Aprender con Edufami es muy facil
                 <br/>

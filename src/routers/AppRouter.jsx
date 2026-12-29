@@ -1,6 +1,6 @@
 import React, { useContext } from 'react'
 import {
-    BrowserRouter as Router,
+    BrowserRouter, HashRouter,
     Switch
   } from 'react-router-dom';
 
@@ -11,6 +11,7 @@ import { DashboardRoutes } from './DashboardRoutes';
 import { DashboardPublicRoutes } from './DashboardPublicRoutes';
 
 // Main App Route to display all routes
+const Router = import.meta.env.BASE_URL === "/" ? BrowserRouter : HashRouter;
 export const AppRouter = () => {
 
     const { user } = useContext(AuthContext);
